@@ -203,3 +203,34 @@
     border-radius: 0.85rem;
   }
 }
+
+.markdown :global(.photo-pair) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  margin: 1.8rem 0;
+}
+
+.markdown :global(.photo-pair) figure {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+  background: rgba(4, 11, 24, 0.55);
+}
+
+.markdown :global(.photo-pair) img {
+  aspect-ratio: 4 / 3;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+  object-fit: contain;
+}
+
+.markdown :global(.photo-pair) figcaption {
+  padding: 0.6rem 1rem;
+  font-size: 0.9em;
+  text-align: center;
+}
