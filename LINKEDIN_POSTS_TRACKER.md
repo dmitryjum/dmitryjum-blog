@@ -17,7 +17,7 @@ Use this document to track your LinkedIn posts for each technical article. Updat
 | How I built a timed quiz loop with React and GraphQL | `how-i-built-a-timed-quiz-loop-with-react-and-graphql.md` | ✅ Posted | 2026-06-25 |
 | Fixing a fast autosave race in Generations | `how-i-fixed-a-fast-autosave-race-in-generations.md` | ✅ Posted | 2026-07-16 |
 | Keeping IVF data safe during bad connections | `how-i-kept-ivf-data-safe-during-bad-connections.md` | ✅ Posted | 2026-08-23 |
-| How I made a Rails weather app feel like a SPA | `how-i-made-a-rails-weather-app-feel-like-a-spa.md` | ⬜️ To Do | |
+| How I made a Rails weather app feel like a SPA | `how-i-made-a-rails-weather-app-feel-like-a-spa.md` | ✅ Posted | 2026-11-09 |
 | How I stopped spectators from seeing future questions | `how-i-stopped-spectators-from-seeing-future-questions.md` | ⬜️ To Do | |
 | How I used jsonb for a scraper-backed Rails API | `how-i-used-jsonb-for-a-scraper-backed-rails-api.md` | ⬜️ To Do | |
 | Treating every background job attempt as a first-class record | `intake-attempt-tracking.md` | ⬜️ To Do | |
@@ -274,7 +274,7 @@ The tests that mattered weren't happy-path integration. They were the mechanics:
 Full breakdown: https://www.dmitryjum.com/blog/posts/how-i-kept-ivf-data-safe-during-bad-connections
 
 ### How I made a Rails weather app feel like a SPA
-**Status:** ⬜️ To Do
+**Status:** ✅ To Do
 **Draft:**
 I built a weather app that feels like a single-page app about a year ago. No React, no JSON API, no Redis.
 Two HTML attributes and one line of config did most of the work.
